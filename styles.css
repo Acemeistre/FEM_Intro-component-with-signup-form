@@ -1,0 +1,24 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /*colors*/
+    --color-dark-grey: #3D3B48;
+    --color-grey: #DEDEDE;
+    --color-deep-purple: #5E54A4;
+    --color-purple: #A6A1CF;
+    --color-purple-2: #BAB7D4;
+    --color-green: #38CC8B;
+    --color-faded-green: #77E2B3;
+    --color-red: #FF7979;
+
+    /*spacing*/
+    --spacing-100: .5rem;
+    --spacing-200: 1rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+    --spacing-600: 3rem;
+    --spacing-800: 4rem;
+}
