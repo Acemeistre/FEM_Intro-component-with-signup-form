@@ -36,3 +36,16 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+header {
+    color: white;
+    text-align: center;
+}
+
+.hero-header {
+    font-size: var(--spacing-400);
+}
+
+.hero-text {
+    font-size: var(--spacing-200);
+}
