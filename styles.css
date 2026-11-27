@@ -91,6 +91,9 @@ form {
 
 .input-wrapper {
     margin: var(--spacing-200) var(--spacing-100);
+    position: relative;
+    display: flex;
+    align-items: center;
 }
 
 input {
@@ -116,3 +119,26 @@ input::placeholder {
 .error-icon {
     display: none;
 }
+
+.error-icon {
+    position: absolute;
+    right: var(--spacing-200);
+}
+
+input.error + .error-icon {
+    display: block;
+}
+
+.first-name-msg.error,
+.last-name-msg.error,
+.email-msg.error,
+.password-msg.error {
+    display: block;
+    font-size: .7rem;
+    font-weight: 500;
+    font-style: italic;
+    margin: -.75rem .5rem 0 0;
+    justify-self: right;
+    color: var(--color-red);
+}
+
