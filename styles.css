@@ -23,3 +23,16 @@
     --spacing-800: 4rem;
 }
 
+body {
+    background-image: url('./images/bg-intro-mobile.svg');
+    background: url('./images/bg-intro-mobile.png'), 
+        var(--color-red);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    font-family: "poppins", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
