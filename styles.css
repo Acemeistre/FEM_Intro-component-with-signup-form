@@ -142,3 +142,22 @@ input.error + .error-icon {
     color: var(--color-red);
 }
 
+button {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    text-align: center;
+    width: 95%;
+    border: none;
+    border-radius: var(--spacing-100);
+    padding: var(--spacing-200) 0;
+    margin: var(--spacing-200) var(--spacing-100) var(--spacing-200) var(--spacing-100);
+    font-family: "poppins", sans-serif;
+    font-weight: 500;
+    font-size: var(--spacing-200);
+    letter-spacing: .1rem;
+    color: white;
+    background: var(--color-green);
+    box-shadow: 0 inset 8px var(--color-green);
+    text-transform: uppercase;
+}
