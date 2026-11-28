@@ -24,8 +24,7 @@
 }
 
 body {
-    background-image: url('./images/bg-intro-mobile.svg');
-    background: url('./images/bg-intro-mobile.png'), 
+    background: url('./images/bg-intro-mobile.png'),
         var(--color-red);
     background-repeat: no-repeat;
     background-size: 100%;
@@ -42,6 +41,11 @@ header {
     text-align: center;
     padding: 0 var(--spacing-200);
     margin: 0 0 var(--spacing-400) 0;
+}
+
+header,
+main {
+    max-width: 32rem;
 }
 
 .hero-header {
@@ -74,6 +78,7 @@ header {
 }
 
 form {
+    width: 100%;
     background: white;
     border-radius: var(--spacing-100);
     box-shadow: 0 var(--spacing-100) rgba(0, 0, 0, .15);
@@ -83,10 +88,10 @@ form {
 
 
 .sr-only {
-    position: absolute; 
-    width: 1px; 
+    position: absolute;
+    width: 1px;
     height: 1px;
-    overflow: hidden; 
+    overflow: hidden;
     clip-path: inset(50%);
 }
 
@@ -116,6 +121,7 @@ input::placeholder {
     left: 1.5rem;
     color: var(--color-dark-grey);
     text-align: center;
+    opacity: 60%;
 }
 
 .first-name-msg,
@@ -131,7 +137,7 @@ input::placeholder {
     right: var(--spacing-200);
 }
 
-input.error + .error-icon {
+input.error+.error-icon {
     display: block;
 }
 
@@ -188,4 +194,15 @@ button:active {
 .terms span {
     color: var(--color-red);
     font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    body {
+        background: url('./images/bg-intro-desktop.png'),
+            var(--color-red);
+        background-size: 100%;
+    }
+    .hero-header {
+        font-size: var(--spacing-600);
+    }
 }
