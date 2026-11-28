@@ -206,3 +206,9 @@ button:active {
         font-size: var(--spacing-600);
     }
 }
+
+@media (min-width: 1280px) {
+    body {
+        flex-direction: row;
+    }
+}
