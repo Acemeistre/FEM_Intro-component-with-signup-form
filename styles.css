@@ -41,11 +41,12 @@ header {
     color: white;
     text-align: center;
     padding: 0 var(--spacing-200);
-    margin-bottom: var(--spacing-600);
+    margin: 0 0 var(--spacing-400) 0;
 }
 
 .hero-header {
     font-size: 1.75rem;
+    margin: 0 0 var(--spacing-300) 0;
 }
 
 .hero-text {
@@ -104,6 +105,11 @@ input {
     border-radius: var(--spacing-100);
 }
 
+input:focus-visible {
+    outline: none;
+    border: 2px solid var(--color-deep-purple);
+}
+
 input::placeholder {
     font-family: "poppins", sans-serif;
     position: absolute;
@@ -151,13 +157,35 @@ button {
     border: none;
     border-radius: var(--spacing-100);
     padding: var(--spacing-200) 0;
-    margin: var(--spacing-200) var(--spacing-100) var(--spacing-200) var(--spacing-100);
+    margin: var(--spacing-200) var(--spacing-100) var(--spacing-100) var(--spacing-100);
     font-family: "poppins", sans-serif;
     font-weight: 500;
     font-size: var(--spacing-200);
     letter-spacing: .1rem;
     color: white;
     background: var(--color-green);
-    box-shadow: 0 inset 8px var(--color-green);
+    box-shadow: inset 0 -6px 0px 0px rgba(0, 0, 0, 0.09);
     text-transform: uppercase;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+button:active {
+    transform: translate(2px, 2px);
+}
+
+.terms {
+    font-size: .8rem;
+    text-align: center;
+    line-height: var(--spacing-300);
+    margin: 0 var(--spacing-100) var(--spacing-300);
+    color: var(--color-purple-2);
+    font-weight: 400;
+}
+
+.terms span {
+    color: var(--color-red);
+    font-weight: 700;
 }
