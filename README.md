@@ -70,7 +70,7 @@ Users should be able to:
 - Figuring out the exact syntax and ordering for box-shadow: inset to recreate that subtle 3D bottom lip on the submit button.
 
 
-#### Continued development/help
+#### Continued development
 - Adding input event listeners so error borders and messages disappear the moment a user starts fixing a field, rather than waiting until they hit submit again.
 - Return to freecodecamp.org to keep practicing JavaScript as it's now easily the thing I'm lease confident in.
 
