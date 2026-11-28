@@ -118,7 +118,7 @@ input:focus-visible {
 input::placeholder {
     font-family: "poppins", sans-serif;
     position: absolute;
-    left: 1.5rem;
+    left: var(--spacing-300);
     color: var(--color-dark-grey);
     text-align: center;
     opacity: 60%;
